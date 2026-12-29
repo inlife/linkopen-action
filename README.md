@@ -78,7 +78,8 @@ The output `found` is the number of app links on the changed lines. To make them
 ## Pull requests from forks
 
 GitHub makes the token read-only on a pull request from a fork, so the action can't comment or commit
-there. It leaves an annotation on each line instead, with the LinkOpen link in it.
+there. It leaves annotations with the LinkOpen links instead. GitHub shows the first 10; the run's log
+has all of them.
 
 ## What it changes
 
