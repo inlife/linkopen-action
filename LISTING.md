@@ -12,6 +12,9 @@ GitHub takes the listing from `action.yml` (name, description, icon) and `README
 
 ## Publish
 
+Steps 1 to 3 were done on 2026-12-29, and the release is saved as a draft with the title and notes above.
+Open the draft instead of step 4's **Draft a release**.
+
 1. Create the public repository `inlife/linkopen-action` and push `main`.
 2. Try it on a pull request (below).
 3. Push the tags: `git tag v1.0.0 && git tag v1 && git push origin v1.0.0 v1`.
