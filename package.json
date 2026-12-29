@@ -1,0 +1,28 @@
+{
+    "name": "linkopen-action",
+    "version": "1.0.0",
+    "private": true,
+    "description": "GitHub Action that finds app links in a pull request's Markdown and suggests LinkOpen links for them.",
+    "homepage": "https://linkopen.app",
+    "repository": "github:inlife/linkopen-action",
+    "license": "MIT",
+    "author": "LinkOpen <hello@linkopen.app> (https://linkopen.app)",
+    "type": "module",
+    "scripts": {
+        "build": "ncc build src/index.js -o dist --license licenses.txt",
+        "test": "node --test"
+    },
+    "devDependencies": {
+        "@vercel/ncc": "^0.45.1",
+        "linkopen": "^0.1.2",
+        "mdast-util-from-markdown": "^2.1.0",
+        "mdast-util-frontmatter": "^2.0.1",
+        "mdast-util-gfm-footnote": "^2.1.0",
+        "mdast-util-mdx": "^3.0.0",
+        "micromark-extension-frontmatter": "^2.0.0",
+        "micromark-extension-gfm-footnote": "^2.1.0",
+        "micromark-extension-mdxjs": "^3.0.0",
+        "micromark-util-decode-string": "^2.0.1",
+        "unist-util-visit": "^5.0.0"
+    }
+}

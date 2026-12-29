@@ -1,0 +1,32 @@
+name: LinkOpen for Markdown
+description: Find obsidian://, slack:// and other app links in a pull request's Markdown and suggest links that stay clickable
+author: LinkOpen
+branding:
+  icon: external-link
+  color: yellow
+
+inputs:
+  mode:
+    description: >-
+      suggest adds a review comment with a suggested change to each line; commit changes the lines on the
+      pull request's branch
+    default: suggest
+  auto:
+    description: >-
+      true makes links that open the app at once; false makes links that show a page with an Open button first
+    default: 'true'
+  bare:
+    description: Also turn app links written out in the text, such as obsidian://open?vault=Notes, into links
+    default: 'false'
+  token:
+    description: >-
+      The token to read the pull request and to comment or commit with. The default is the workflow's own
+    default: ${{ github.token }}
+
+outputs:
+  found:
+    description: How many app links the pull request's changed lines have
+
+runs:
+  using: node24
+  main: dist/index.js
