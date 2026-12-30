@@ -10,10 +10,11 @@ GitHub takes the listing from `action.yml` (name, description, icon) and `README
 - **Release notes:** Finds app links such as obsidian://, slack:// and vscode:// in the Markdown a pull
   request changes, and suggests or commits LinkOpen links that stay clickable on GitHub.
 
+Live since 2026-12-30: https://github.com/marketplace/actions/linkopen-for-markdown
+
 ## Publish
 
-Steps 1 to 3 were done on 2026-12-29, and the release is saved as a draft with the title and notes above.
-Open the draft instead of step 4's **Draft a release**.
+Done for 1.0.0. The README says how to release a later version.
 
 1. Create the public repository `inlife/linkopen-action` and push `main`.
 2. Try it on a pull request (below).

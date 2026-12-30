@@ -2,7 +2,7 @@
 
 - **Slug:** `github-action`
 - **Name:** GitHub Action
-- **Listing:** LISTING_URL_TBD (will be https://github.com/marketplace/actions/linkopen-for-markdown)
+- **Listing:** https://github.com/marketplace/actions/linkopen-for-markdown (live since 2026-12-30)
 - **One sentence:** Finds app links in a pull request's Markdown and suggests links that stay
   clickable on GitHub.
 - **Platforms:** GitHub Actions
